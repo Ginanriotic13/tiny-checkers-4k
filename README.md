@@ -1,6 +1,11 @@
 # Tiny checkers engine (4 KB Python)
 
-A complete English-draughts engine in `main.py`, packed with `makefun compress`
+[![make.fun bounty](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![live rank](https://make.fun/badge/tiny-checkers-01-run-20261201/Ginanriotic13/tiny-checkers-4k/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![live reward](https://make.fun/badge/tiny-checkers-01-run-20261201/Ginanriotic13/tiny-checkers-4k/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+
+Entry for the [make.fun tiny checkers bounty](https://make.fun/bounty/tiny-checkers-01-run-20261201):
+a complete English-draughts engine in `main.py`, packed with `makefun compress`
 from a readable source. Python 3.13 standard library only, no other file read or
 executed at runtime.
 
